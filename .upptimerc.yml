@@ -226,6 +226,16 @@ sites:
       - 301
       - 302
 
+  # ── Haszno háttérgyűjtők (hasznoserver) ────────────────────────────────────
+  # A haszno.com/api/status JSON-ja a hasznotok-collectorok állapotát is mutatja.
+  # A gmaps_grid akkor "down", ha 1 órája nem nő a Google Maps-rácsgyűjtés CSV-je.
+  - name: Haszno térképgyűjtő (Google Maps)
+    url: https://haszno.com/api/status
+    slug: haszno-gmaps-grid
+    expectedStatusCodes:
+      - 200
+    __dangerous__body_down: '"key":"collector:gmaps_grid","status":"down"'
+
 status-website:
   # Custom domain for GitHub Pages
   cname: status.webu.hu
