@@ -218,14 +218,6 @@ sites:
     expectedStatusCodes:
       - 200
 
-  - name: Gotto Admin teszt
-    url: https://admin.gotto.webuteszt.hu
-    slug: teszt-gotto-admin
-    expectedStatusCodes:
-      - 200
-      - 301
-      - 302
-
   # ── Haszno háttérgyűjtők (hasznoserver) ────────────────────────────────────
   # A haszno.com/api/status JSON-ja a hasznotok-collectorok állapotát is mutatja.
   # A gmaps_grid akkor "down", ha 1 órája nem nő a Google Maps-rácsgyűjtés CSV-je.
