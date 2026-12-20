@@ -22,12 +22,12 @@
     "url": "https://api.webu.hu/health",
     "icon": "https://icons.duckduckgo.com/ip3/api.webu.hu.ico",
     "slug": "webu-api",
-    "status": "up",
-    "uptime": "91.56%",
-    "uptimeDay": "52.92%",
-    "uptimeWeek": "84.72%",
-    "uptimeMonth": "95.17%",
-    "uptimeYear": "91.56%",
+    "status": "down",
+    "uptime": "91.47%",
+    "uptimeDay": "44.08%",
+    "uptimeWeek": "83.46%",
+    "uptimeMonth": "94.87%",
+    "uptimeYear": "91.47%",
     "time": 649,
     "timeDay": 504,
     "timeWeek": 673,
@@ -45,7 +45,7 @@
       "2026-12-12": 128,
       "2026-12-17": 242,
       "2026-12-18": 619,
-      "2026-12-20": 678
+      "2026-12-20": 805
     }
   },
   {
@@ -53,12 +53,12 @@
     "url": "https://admin.webu.hu",
     "icon": "https://icons.duckduckgo.com/ip3/admin.webu.hu.ico",
     "slug": "webu-admin",
-    "status": "up",
-    "uptime": "95.20%",
-    "uptimeDay": "53.26%",
-    "uptimeWeek": "84.91%",
-    "uptimeMonth": "91.32%",
-    "uptimeYear": "95.20%",
+    "status": "down",
+    "uptime": "95.10%",
+    "uptimeDay": "44.76%",
+    "uptimeWeek": "83.70%",
+    "uptimeMonth": "91.04%",
+    "uptimeYear": "95.10%",
     "time": 1301,
     "timeDay": 1104,
     "timeWeek": 1291,
@@ -77,7 +77,7 @@
       "2026-12-12": 123,
       "2026-12-17": 238,
       "2026-12-18": 610,
-      "2026-12-20": 673
+      "2026-12-20": 795
     }
   },
   {
@@ -103,12 +103,12 @@
     "url": "https://seo.webu.hu",
     "icon": "https://icons.duckduckgo.com/ip3/seo.webu.hu.ico",
     "slug": "webu-seo",
-    "status": "up",
-    "uptime": "96.87%",
-    "uptimeDay": "53.60%",
-    "uptimeWeek": "85.11%",
-    "uptimeMonth": "95.30%",
-    "uptimeYear": "96.87%",
+    "status": "down",
+    "uptime": "96.77%",
+    "uptimeDay": "45.43%",
+    "uptimeWeek": "83.94%",
+    "uptimeMonth": "95.03%",
+    "uptimeYear": "96.77%",
     "time": 625,
     "timeDay": 575,
     "timeWeek": 618,
@@ -124,7 +124,7 @@
       "2026-12-12": 119,
       "2026-12-17": 233,
       "2026-12-18": 601,
-      "2026-12-20": 668
+      "2026-12-20": 786
     }
   },
   {
@@ -132,12 +132,12 @@
     "url": "https://kollarrobert.sk",
     "icon": "https://icons.duckduckgo.com/ip3/kollarrobert.sk.ico",
     "slug": "kollar-fooldal",
-    "status": "up",
-    "uptime": "96.92%",
-    "uptimeDay": "53.93%",
-    "uptimeWeek": "85.30%",
-    "uptimeMonth": "95.36%",
-    "uptimeYear": "96.92%",
+    "status": "down",
+    "uptime": "96.82%",
+    "uptimeDay": "46.11%",
+    "uptimeWeek": "84.18%",
+    "uptimeMonth": "95.11%",
+    "uptimeYear": "96.82%",
     "time": 704,
     "timeDay": 629,
     "timeWeek": 693,
@@ -153,7 +153,7 @@
       "2026-12-12": 114,
       "2026-12-17": 228,
       "2026-12-18": 591,
-      "2026-12-20": 663
+      "2026-12-20": 776
     }
   },
   {
@@ -161,12 +161,12 @@
     "url": "https://rezervacia.kollarrobert.sk/readyz",
     "icon": "https://icons.duckduckgo.com/ip3/rezervacia.kollarrobert.sk.ico",
     "slug": "kollar-rezervacia",
-    "status": "up",
-    "uptime": "96.97%",
-    "uptimeDay": "54.27%",
-    "uptimeWeek": "85.49%",
-    "uptimeMonth": "95.43%",
-    "uptimeYear": "96.97%",
+    "status": "down",
+    "uptime": "96.87%",
+    "uptimeDay": "46.78%",
+    "uptimeWeek": "84.42%",
+    "uptimeMonth": "95.18%",
+    "uptimeYear": "96.87%",
     "time": 546,
     "timeDay": 505,
     "timeWeek": 556,
@@ -181,7 +181,7 @@
       "2026-12-12": 109,
       "2026-12-17": 223,
       "2026-12-18": 581,
-      "2026-12-20": 659
+      "2026-12-20": 767
     }
   },
   {
@@ -189,12 +189,12 @@
     "url": "https://admin.kollarrobert.sk",
     "icon": "https://icons.duckduckgo.com/ip3/admin.kollarrobert.sk.ico",
     "slug": "kollar-admin",
-    "status": "up",
-    "uptime": "97.01%",
-    "uptimeDay": "54.60%",
-    "uptimeWeek": "85.68%",
-    "uptimeMonth": "95.50%",
-    "uptimeYear": "97.01%",
+    "status": "down",
+    "uptime": "96.93%",
+    "uptimeDay": "47.46%",
+    "uptimeWeek": "84.66%",
+    "uptimeMonth": "95.26%",
+    "uptimeYear": "96.93%",
     "time": 716,
     "timeDay": 642,
     "timeWeek": 746,
@@ -209,7 +209,7 @@
       "2026-12-12": 104,
       "2026-12-17": 218,
       "2026-12-18": 571,
-      "2026-12-20": 654
+      "2026-12-20": 757
     }
   },
   {
@@ -217,12 +217,12 @@
     "url": "https://koronakert.eu",
     "icon": "https://icons.duckduckgo.com/ip3/koronakert.eu.ico",
     "slug": "koronakert-webshop",
-    "status": "up",
-    "uptime": "97.06%",
-    "uptimeDay": "54.94%",
-    "uptimeWeek": "85.87%",
-    "uptimeMonth": "95.56%",
-    "uptimeYear": "97.06%",
+    "status": "down",
+    "uptime": "96.97%",
+    "uptimeDay": "48.13%",
+    "uptimeWeek": "84.90%",
+    "uptimeMonth": "95.34%",
+    "uptimeYear": "96.97%",
     "time": 540,
     "timeDay": 338,
     "timeWeek": 506,
@@ -237,7 +237,7 @@
       "2026-12-12": 99,
       "2026-12-17": 213,
       "2026-12-18": 561,
-      "2026-12-20": 649
+      "2026-12-20": 747
     }
   },
   {
@@ -245,12 +245,12 @@
     "url": "https://admin.koronakert.eu",
     "icon": "https://icons.duckduckgo.com/ip3/admin.koronakert.eu.ico",
     "slug": "koronakert-admin",
-    "status": "up",
-    "uptime": "97.10%",
-    "uptimeDay": "55.28%",
-    "uptimeWeek": "86.06%",
-    "uptimeMonth": "95.63%",
-    "uptimeYear": "97.10%",
+    "status": "down",
+    "uptime": "97.03%",
+    "uptimeDay": "48.81%",
+    "uptimeWeek": "85.14%",
+    "uptimeMonth": "95.42%",
+    "uptimeYear": "97.03%",
     "time": 1166,
     "timeDay": 1067,
     "timeWeek": 1248,
@@ -265,7 +265,7 @@
       "2026-12-12": 94,
       "2026-12-17": 209,
       "2026-12-18": 552,
-      "2026-12-20": 644
+      "2026-12-20": 737
     }
   },
   {
@@ -273,12 +273,12 @@
     "url": "https://search.koronakert.hu/health",
     "icon": "https://icons.duckduckgo.com/ip3/search.koronakert.hu.ico",
     "slug": "koronakert-search",
-    "status": "up",
-    "uptime": "95.37%",
-    "uptimeDay": "55.61%",
-    "uptimeWeek": "86.26%",
-    "uptimeMonth": "95.69%",
-    "uptimeYear": "95.37%",
+    "status": "down",
+    "uptime": "95.30%",
+    "uptimeDay": "49.48%",
+    "uptimeWeek": "85.38%",
+    "uptimeMonth": "95.49%",
+    "uptimeYear": "95.30%",
     "time": 643,
     "timeDay": 497,
     "timeWeek": 608,
@@ -294,7 +294,7 @@
       "2026-12-12": 90,
       "2026-12-17": 204,
       "2026-12-18": 543,
-      "2026-12-20": 639
+      "2026-12-20": 727
     }
   },
   {
@@ -302,12 +302,12 @@
     "url": "https://img.koronakert.hu",
     "icon": "https://icons.duckduckgo.com/ip3/img.koronakert.hu.ico",
     "slug": "koronakert-img",
-    "status": "up",
-    "uptime": "95.41%",
-    "uptimeDay": "55.95%",
-    "uptimeWeek": "86.45%",
-    "uptimeMonth": "95.76%",
-    "uptimeYear": "95.41%",
+    "status": "down",
+    "uptime": "95.35%",
+    "uptimeDay": "50.15%",
+    "uptimeWeek": "85.62%",
+    "uptimeMonth": "95.57%",
+    "uptimeYear": "95.35%",
     "time": 652,
     "timeDay": 608,
     "timeWeek": 729,
@@ -323,7 +323,7 @@
       "2026-12-12": 85,
       "2026-12-17": 199,
       "2026-12-18": 533,
-      "2026-12-20": 634
+      "2026-12-20": 717
     }
   },
   {
@@ -331,12 +331,12 @@
     "url": "https://lifted.sk",
     "icon": "https://icons.duckduckgo.com/ip3/lifted.sk.ico",
     "slug": "lifted-webshop",
-    "status": "up",
-    "uptime": "96.88%",
-    "uptimeDay": "56.28%",
-    "uptimeWeek": "83.00%",
-    "uptimeMonth": "94.99%",
-    "uptimeYear": "96.88%",
+    "status": "down",
+    "uptime": "96.82%",
+    "uptimeDay": "50.83%",
+    "uptimeWeek": "82.23%",
+    "uptimeMonth": "94.81%",
+    "uptimeYear": "96.82%",
     "time": 617,
     "timeDay": 226,
     "timeWeek": 343,
@@ -352,7 +352,7 @@
       "2026-12-17": 194,
       "2026-12-18": 523,
       "2026-12-19": 367,
-      "2026-12-20": 630
+      "2026-12-20": 709
     }
   },
   {
@@ -360,12 +360,12 @@
     "url": "https://admin.lifted.sk",
     "icon": "https://icons.duckduckgo.com/ip3/admin.lifted.sk.ico",
     "slug": "lifted-admin",
-    "status": "up",
-    "uptime": "97.20%",
-    "uptimeDay": "56.62%",
-    "uptimeWeek": "86.83%",
-    "uptimeMonth": "95.89%",
-    "uptimeYear": "97.20%",
+    "status": "down",
+    "uptime": "97.14%",
+    "uptimeDay": "51.50%",
+    "uptimeWeek": "86.10%",
+    "uptimeMonth": "95.73%",
+    "uptimeYear": "97.14%",
     "time": 1078,
     "timeDay": 913,
     "timeWeek": 1030,
@@ -381,7 +381,7 @@
       "2026-12-12": 75,
       "2026-12-17": 189,
       "2026-12-18": 513,
-      "2026-12-20": 625
+      "2026-12-20": 699
     }
   },
   {
@@ -389,12 +389,12 @@
     "url": "https://img.lifted.sk",
     "icon": "https://icons.duckduckgo.com/ip3/img.lifted.sk.ico",
     "slug": "lifted-img",
-    "status": "up",
-    "uptime": "97.32%",
-    "uptimeDay": "56.96%",
-    "uptimeWeek": "87.02%",
-    "uptimeMonth": "95.96%",
-    "uptimeYear": "97.32%",
+    "status": "down",
+    "uptime": "97.27%",
+    "uptimeDay": "52.18%",
+    "uptimeWeek": "86.34%",
+    "uptimeMonth": "95.80%",
+    "uptimeYear": "97.27%",
     "time": 552,
     "timeDay": 428,
     "timeWeek": 588,
@@ -409,7 +409,7 @@
       "2026-12-12": 70,
       "2026-12-17": 184,
       "2026-12-18": 503,
-      "2026-12-20": 620
+      "2026-12-20": 689
     }
   },
   {
@@ -417,12 +417,12 @@
     "url": "https://teherguminet.hu",
     "icon": "https://icons.duckduckgo.com/ip3/teherguminet.hu.ico",
     "slug": "teherguminet-webshop",
-    "status": "up",
-    "uptime": "96.70%",
-    "uptimeDay": "57.29%",
-    "uptimeWeek": "83.58%",
-    "uptimeMonth": "95.19%",
-    "uptimeYear": "96.70%",
+    "status": "down",
+    "uptime": "96.66%",
+    "uptimeDay": "52.85%",
+    "uptimeWeek": "82.95%",
+    "uptimeMonth": "95.04%",
+    "uptimeYear": "96.66%",
     "time": 1203,
     "timeDay": 686,
     "timeWeek": 1013,
@@ -440,7 +440,7 @@
       "2026-12-17": 180,
       "2026-12-18": 494,
       "2026-12-19": 366,
-      "2026-12-20": 615
+      "2026-12-20": 679
     }
   },
   {
@@ -448,12 +448,12 @@
     "url": "https://admin.teherguminet.hu",
     "icon": "https://icons.duckduckgo.com/ip3/admin.teherguminet.hu.ico",
     "slug": "teherguminet-admin",
-    "status": "up",
-    "uptime": "96.84%",
-    "uptimeDay": "57.63%",
-    "uptimeWeek": "87.41%",
-    "uptimeMonth": "94.72%",
-    "uptimeYear": "96.84%",
+    "status": "down",
+    "uptime": "96.80%",
+    "uptimeDay": "53.53%",
+    "uptimeWeek": "86.82%",
+    "uptimeMonth": "94.58%",
+    "uptimeYear": "96.80%",
     "time": 2831,
     "timeDay": 4403,
     "timeWeek": 2241,
@@ -469,7 +469,7 @@
       "2026-12-12": 61,
       "2026-12-17": 175,
       "2026-12-18": 485,
-      "2026-12-20": 610
+      "2026-12-20": 669
     }
   },
   {
@@ -477,12 +477,12 @@
     "url": "https://compastor.hu",
     "icon": "https://icons.duckduckgo.com/ip3/compastor.hu.ico",
     "slug": "compastor-webshop",
-    "status": "up",
-    "uptime": "96.80%",
-    "uptimeDay": "57.97%",
-    "uptimeWeek": "83.97%",
-    "uptimeMonth": "95.32%",
-    "uptimeYear": "96.80%",
+    "status": "down",
+    "uptime": "96.76%",
+    "uptimeDay": "54.20%",
+    "uptimeWeek": "83.43%",
+    "uptimeMonth": "95.20%",
+    "uptimeYear": "96.76%",
     "time": 509,
     "timeDay": 312,
     "timeWeek": 475,
@@ -500,7 +500,7 @@
       "2026-12-17": 170,
       "2026-12-18": 475,
       "2026-12-19": 366,
-      "2026-12-20": 605
+      "2026-12-20": 659
     }
   },
   {
@@ -508,12 +508,12 @@
     "url": "https://admin.compastor.hu",
     "icon": "https://icons.duckduckgo.com/ip3/admin.compastor.hu.ico",
     "slug": "compastor-admin",
-    "status": "up",
-    "uptime": "97.51%",
-    "uptimeDay": "58.30%",
-    "uptimeWeek": "87.79%",
-    "uptimeMonth": "96.22%",
-    "uptimeYear": "97.51%",
+    "status": "down",
+    "uptime": "97.47%",
+    "uptimeDay": "54.88%",
+    "uptimeWeek": "87.30%",
+    "uptimeMonth": "96.11%",
+    "uptimeYear": "97.47%",
     "time": 1235,
     "timeDay": 926,
     "timeWeek": 1233,
@@ -528,7 +528,7 @@
       "2026-12-12": 51,
       "2026-12-17": 165,
       "2026-12-18": 465,
-      "2026-12-20": 600
+      "2026-12-20": 649
     }
   },
   {
@@ -536,12 +536,12 @@
     "url": "https://marvahome.com",
     "icon": "https://icons.duckduckgo.com/ip3/marvahome.com.ico",
     "slug": "marvahome-webshop",
-    "status": "up",
-    "uptime": "96.89%",
-    "uptimeDay": "58.64%",
-    "uptimeWeek": "84.35%",
-    "uptimeMonth": "95.46%",
-    "uptimeYear": "96.89%",
+    "status": "down",
+    "uptime": "96.86%",
+    "uptimeDay": "55.55%",
+    "uptimeWeek": "83.91%",
+    "uptimeMonth": "95.35%",
+    "uptimeYear": "96.86%",
     "time": 475,
     "timeDay": 798,
     "timeWeek": 496,
@@ -559,7 +559,7 @@
       "2026-12-17": 160,
       "2026-12-18": 455,
       "2026-12-19": 366,
-      "2026-12-20": 596
+      "2026-12-20": 640
     }
   },
   {
@@ -567,12 +567,12 @@
     "url": "https://admin.marvahome.com",
     "icon": "https://icons.duckduckgo.com/ip3/admin.marvahome.com.ico",
     "slug": "marvahome-admin",
-    "status": "up",
-    "uptime": "97.60%",
-    "uptimeDay": "58.97%",
-    "uptimeWeek": "88.18%",
-    "uptimeMonth": "96.36%",
-    "uptimeYear": "97.60%",
+    "status": "down",
+    "uptime": "97.57%",
+    "uptimeDay": "56.23%",
+    "uptimeWeek": "87.78%",
+    "uptimeMonth": "96.27%",
+    "uptimeYear": "97.57%",
     "time": 1057,
     "timeDay": 863,
     "timeWeek": 1065,
@@ -587,7 +587,7 @@
       "2026-12-12": 41,
       "2026-12-17": 156,
       "2026-12-18": 445,
-      "2026-12-20": 591
+      "2026-12-20": 631
     }
   },
   {
@@ -596,11 +596,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/modulix.sk.ico",
     "slug": "modulix",
     "status": "up",
-    "uptime": "99.18%",
+    "uptime": "99.19%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "99.18%",
+    "uptimeYear": "99.19%",
     "time": 793,
     "timeDay": 542,
     "timeWeek": 740,
@@ -636,12 +636,12 @@
     "url": "https://recodee.com",
     "icon": "https://icons.duckduckgo.com/ip3/recodee.com.ico",
     "slug": "recodee",
-    "status": "up",
-    "uptime": "97.64%",
-    "uptimeDay": "59.31%",
-    "uptimeWeek": "88.37%",
-    "uptimeMonth": "96.42%",
-    "uptimeYear": "97.64%",
+    "status": "down",
+    "uptime": "97.62%",
+    "uptimeDay": "56.90%",
+    "uptimeWeek": "88.02%",
+    "uptimeMonth": "96.34%",
+    "uptimeYear": "97.62%",
     "time": 732,
     "timeDay": 614,
     "timeWeek": 751,
@@ -656,7 +656,7 @@
       "2026-12-12": 36,
       "2026-12-17": 151,
       "2026-12-18": 436,
-      "2026-12-20": 586
+      "2026-12-20": 621
     }
   },
   {
@@ -664,12 +664,12 @@
     "url": "https://volariax.com",
     "icon": "https://icons.duckduckgo.com/ip3/volariax.com.ico",
     "slug": "volaria",
-    "status": "up",
-    "uptime": "73.39%",
-    "uptimeDay": "59.64%",
-    "uptimeWeek": "88.56%",
-    "uptimeMonth": "96.49%",
-    "uptimeYear": "73.39%",
+    "status": "down",
+    "uptime": "73.46%",
+    "uptimeDay": "57.58%",
+    "uptimeWeek": "88.26%",
+    "uptimeMonth": "96.42%",
+    "uptimeYear": "73.46%",
     "time": 953,
     "timeDay": 436,
     "timeWeek": 545,
@@ -711,7 +711,7 @@
       "2026-12-12": 32,
       "2026-12-17": 146,
       "2026-12-18": 427,
-      "2026-12-20": 581
+      "2026-12-20": 611
     }
   },
   {
@@ -719,12 +719,12 @@
     "url": "https://munchi.hu",
     "icon": "https://icons.duckduckgo.com/ip3/munchi.hu.ico",
     "slug": "munchi-webshop",
-    "status": "up",
-    "uptime": "97.39%",
-    "uptimeDay": "59.98%",
-    "uptimeWeek": "85.12%",
-    "uptimeMonth": "95.72%",
-    "uptimeYear": "97.39%",
+    "status": "down",
+    "uptime": "97.37%",
+    "uptimeDay": "58.25%",
+    "uptimeWeek": "84.87%",
+    "uptimeMonth": "95.66%",
+    "uptimeYear": "97.37%",
     "time": 632,
     "timeDay": 407,
     "timeWeek": 548,
@@ -740,7 +740,7 @@
       "2026-12-17": 141,
       "2026-12-18": 417,
       "2026-12-19": 366,
-      "2026-12-20": 576
+      "2026-12-20": 601
     }
   },
   {
@@ -748,12 +748,12 @@
     "url": "https://tevagyapuzzle.hu",
     "icon": "https://icons.duckduckgo.com/ip3/tevagyapuzzle.hu.ico",
     "slug": "tevagyapuzzle-webshop",
-    "status": "up",
-    "uptime": "97.12%",
-    "uptimeDay": "60.32%",
-    "uptimeWeek": "85.31%",
-    "uptimeMonth": "95.79%",
-    "uptimeYear": "97.12%",
+    "status": "down",
+    "uptime": "97.11%",
+    "uptimeDay": "58.93%",
+    "uptimeWeek": "85.12%",
+    "uptimeMonth": "95.74%",
+    "uptimeYear": "97.11%",
     "time": 420,
     "timeDay": 274,
     "timeWeek": 359,
@@ -771,7 +771,7 @@
       "2026-12-17": 136,
       "2026-12-18": 407,
       "2026-12-19": 366,
-      "2026-12-20": 571
+      "2026-12-20": 591
     }
   },
   {
@@ -779,11 +779,11 @@
     "url": "https://portasmosonmagyarovar.hu",
     "icon": "https://icons.duckduckgo.com/ip3/portasmosonmagyarovar.hu.ico",
     "slug": "portas-webshop",
-    "status": "up",
+    "status": "down",
     "uptime": "97.16%",
-    "uptimeDay": "60.65%",
-    "uptimeWeek": "85.51%",
-    "uptimeMonth": "95.85%",
+    "uptimeDay": "59.60%",
+    "uptimeWeek": "85.36%",
+    "uptimeMonth": "95.82%",
     "uptimeYear": "97.16%",
     "time": 516,
     "timeDay": 326,
@@ -802,7 +802,7 @@
       "2026-12-17": 131,
       "2026-12-18": 397,
       "2026-12-19": 366,
-      "2026-12-20": 567
+      "2026-12-20": 582
     }
   },
   {
@@ -810,11 +810,11 @@
     "url": "https://trusbau.webuteszt.hu",
     "icon": "https://icons.duckduckgo.com/ip3/trusbau.webuteszt.hu.ico",
     "slug": "teszt-trusbau",
-    "status": "up",
+    "status": "down",
     "uptime": "97.87%",
-    "uptimeDay": "60.99%",
-    "uptimeWeek": "89.33%",
-    "uptimeMonth": "96.75%",
+    "uptimeDay": "60.28%",
+    "uptimeWeek": "89.22%",
+    "uptimeMonth": "96.73%",
     "uptimeYear": "97.87%",
     "time": 949,
     "timeDay": 758,
@@ -830,7 +830,7 @@
       "2026-12-12": 12,
       "2026-12-17": 126,
       "2026-12-18": 387,
-      "2026-12-20": 562
+      "2026-12-20": 572
     }
   },
   {
@@ -838,11 +838,11 @@
     "url": "https://mite.webuteszt.hu",
     "icon": "https://icons.duckduckgo.com/ip3/mite.webuteszt.hu.ico",
     "slug": "teszt-mite",
-    "status": "up",
+    "status": "down",
     "uptime": "97.92%",
-    "uptimeDay": "61.33%",
-    "uptimeWeek": "89.52%",
-    "uptimeMonth": "96.82%",
+    "uptimeDay": "60.95%",
+    "uptimeWeek": "89.46%",
+    "uptimeMonth": "96.81%",
     "uptimeYear": "97.92%",
     "time": 879,
     "timeDay": 843,
@@ -858,7 +858,7 @@
       "2026-12-12": 7,
       "2026-12-17": 122,
       "2026-12-18": 378,
-      "2026-12-20": 557
+      "2026-12-20": 562
     }
   },
   {
@@ -866,10 +866,10 @@
     "url": "https://lebenyse.webuteszt.hu",
     "icon": "https://icons.duckduckgo.com/ip3/lebenyse.webuteszt.hu.ico",
     "slug": "teszt-lebenyse",
-    "status": "up",
+    "status": "down",
     "uptime": "97.97%",
-    "uptimeDay": "61.66%",
-    "uptimeWeek": "89.71%",
+    "uptimeDay": "61.62%",
+    "uptimeWeek": "89.70%",
     "uptimeMonth": "96.89%",
     "uptimeYear": "97.97%",
     "time": 1366,
@@ -886,7 +886,7 @@
       "2026-12-12": 3,
       "2026-12-17": 117,
       "2026-12-18": 369,
-      "2026-12-20": 552
+      "2026-12-20": 553
     }
   },
   {
